@@ -37,9 +37,6 @@
   resolved "https://registry.npmjs.org/@typescript/typescript-linux-x64/-/typescript-linux-x64-7.0.2.tgz"
   integrity sha512-EYdf2cNg7rgCWJnxCdJ+F3V39O8ihb37eHAu1LK8oAFizgTQbPOK7zHHXbPt8rX24COqODXeI3sIf0fCXG7H/A==
 
-"@xmldom/xmldom@^0.8.7":
-  version "0.8.7"
-
 argparse@^3.0.3:
   version "3.0.4"
   resolved "https://registry.npmjs.org/argparse/-/argparse-3.0.4.tgz"
@@ -211,12 +208,10 @@ path-scurry@^2.0.2:
     lru-cache "^11.0.0"
     minipass "^7.1.2"
 
-pdf2json@^2.0.2:
-  version "2.0.2"
-  resolved "https://registry.npmjs.org/pdf2json/-/pdf2json-2.0.2.tgz"
-  integrity sha512-BFt5zy5VeAc6sOAUy+TWT6cM+eFFrFoSzcqFUYjKK82lukq5/1SwCD9QdC4ostj0/u3NEr6cqDsqVL/971U28Q==
-  dependencies:
-    "@xmldom/xmldom" "^0.8.7"
+pdf2json@^4.1.1:
+  version "4.1.1"
+  resolved "https://registry.npmjs.org/pdf2json/-/pdf2json-4.1.1.tgz"
+  integrity sha512-i5lJ+qhl2R4dO2+Jnd/yMlxML93Fgv3WUJ+UJl1L5//44R/4exMx2b0furEjHynUR5XCx8G0QyOqbngtyTa2Dw==
 
 picocolors@^1.1.1:
   version "1.1.1"

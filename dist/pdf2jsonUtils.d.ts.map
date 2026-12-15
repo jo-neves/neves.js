@@ -1,1 +1,1 @@
-{"version":3,"file":"pdf2jsonUtils.d.ts","sourceRoot":"","sources":["../src/pdf2jsonUtils.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,SAAS,EAAE,MAAM,YAAY,CAAC;AAEvC,eAAO,MAAM,kBAAkB,SAAU,GAAG,SAAS,MAAM,SAAS,MAAM,WAEzE,CAAC;AAEF,eAAO,MAAM,qBAAqB,cAAe,SAAS,aAgBzD,CAAC"}
+{"version":3,"file":"pdf2jsonUtils.d.ts","sourceRoot":"","sources":["../src/pdf2jsonUtils.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,SAAS,MAAM,UAAU,CAAC;AAKtC,eAAO,MAAM,kBAAkB,SAAU,GAAG,SAAS,MAAM,SAAS,MAAM,KAAG,MAE5E,CAAC;AAKF,eAAO,MAAM,qBAAqB,cAAe,SAAS,aAsBzD,CAAC"}

@@ -34,6 +34,8 @@ npm run compile  # Rebuild dist/, which is committed
 To release a new version, run `npm version <patch|minor|major> --no-git-tag-version` in your pull request. When it's merged, CI publishes the package, then creates the `v<version>` tag and the GitHub release. If the version didn't change, nothing is released.
 
 ## External Libs
+- PDF parsing
+  - https://github.com/modesty/pdf2json (version 4 or later, which needs Node.js 22.23.2 or later)
 - Testing
   - https://mochajs.org
   - https://www.chaijs.com
