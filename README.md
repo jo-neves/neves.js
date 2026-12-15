@@ -31,7 +31,14 @@ npm run compile  # Rebuild dist/, which is committed
 
 `master` only accepts changes through pull requests. The tests run when a pull request is opened or updated.
 
-To release a new version, run `npm version <patch|minor|major> --no-git-tag-version` in your pull request. When it's merged, CI publishes the package, then creates the `v<version>` tag and the GitHub release. If the version didn't change, nothing is released.
+Add every notable change to the `Unreleased` section of [CHANGELOG.md](CHANGELOG.md), in the same pull request.
+
+To release a new version, do this in your pull request:
+
+1. Run `npm version <patch|minor|major> --no-git-tag-version`.
+2. In `CHANGELOG.md`, move the `Unreleased` changes to a section with the new version and date, and update the links at the end of the file.
+
+When it's merged, CI publishes the package, then creates the `v<version>` tag and the GitHub release. If the version didn't change, nothing is released.
 
 ## External Libs
 - PDF parsing
