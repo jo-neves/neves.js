@@ -4,14 +4,12 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased]
+## [0.0.2] - 2026-12-15
 
 ### Added
 
 - `isWindows`, `isLinux` and `isMacOS`, in the new `os` module.
 - `isLinkedTo` and `createLink`, in the `fileSystem` module.
-
-## [0.0.2] - 2026-12-15
 
 ### Changed
 
@@ -33,6 +31,5 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 - String, object, file system and PDF text utilities.
 
-[Unreleased]: https://github.com/jo-neves/neves.js/compare/v0.0.2...HEAD
 [0.0.2]: https://github.com/jo-neves/neves.js/compare/441df44...v0.0.2
 [0.0.1]: https://github.com/jo-neves/neves.js/tree/441df44
