@@ -19,3 +19,4 @@ __exportStar(require("./string"), exports);
 __exportStar(require("./object"), exports);
 __exportStar(require("./pdf2jsonUtils"), exports);
 __exportStar(require("./fileSystem"), exports);
+__exportStar(require("./os"), exports);

@@ -1,1 +1,1 @@
-{"version":3,"file":"fileSystem.d.ts","sourceRoot":"","sources":["../src/fileSystem.ts"],"names":[],"mappings":"AAEA,eAAO,MAAM,cAAc,cAE1B,CAAC"}
+{"version":3,"file":"fileSystem.d.ts","sourceRoot":"","sources":["../src/fileSystem.ts"],"names":[],"mappings":"AAKA,MAAM,WAAW,WAAW;IAExB,MAAM,EAAE,MAAM,CAAC;IAEf,MAAM,EAAE,MAAM,CAAC;IAEf,KAAK,EAAE,OAAO,CAAC;CAClB;AAED,MAAM,MAAM,QAAQ,GAAG,UAAU,GAAG,MAAM,CAAC;AAE3C,eAAO,MAAM,cAAc,cAE1B,CAAC;AAGF,eAAO,MAAM,UAAU,WAAY,MAAM,UAAU,MAAM,KAAG,OAM3D,CAAC;AAUF,eAAO,MAAM,UAAU,8BAA+B,WAAW,KAAG,QAmBnE,CAAC"}
