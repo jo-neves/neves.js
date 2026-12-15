@@ -37,3 +37,4 @@ To release a new version, run `npm version <patch|minor|major> --no-git-tag-vers
 - Testing
   - https://mochajs.org
   - https://www.chaijs.com
+  - https://tsx.is (runs the TypeScript tests)

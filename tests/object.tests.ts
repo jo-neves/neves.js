@@ -1,12 +1,9 @@
 import { TestDataFrame } from "./types";
-import { expect, should } from "chai";
+import { expect } from "chai";
+import "chai/register-should.js";
 import { getObjValueByKey, isEmptyObj, isObj } from "../src/object";
 
 describe("objects", function () {
-    this.beforeAll(() => {
-        should();
-    });
-
     describe("isObj", function () {
         it("specifies if the input is an object", function () {
             const data: TestDataFrame<any, boolean> = [

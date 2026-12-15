@@ -10,14 +10,11 @@ import {
     toTitleCaseWord,
     toTitleCaseSentence,
 } from "../src/string";
-import { expect, should } from "chai";
+import { expect } from "chai";
+import "chai/register-should.js";
 import { TestDataFrame } from "./types";
 
 describe("strings", function () {
-    this.beforeAll(() => {
-        should();
-    });
-
     describe("isStrNullOrUndefined", function () {
         it("specifies if a string is null or undefined", function () {
             const data: TestDataFrame<string | null | undefined, boolean> = [
