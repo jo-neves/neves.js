@@ -1,13 +1,12 @@
 export const emptyString = "";
 export const spaceString = " ";
 
+/**
+ * Specifies if a string is null or undefined.
+ */
 export const isStrNullOrUndefined = (
     value: string | undefined | null
 ): boolean => {
-    if (typeof value !== "string") {
-        return false;
-    }
-
     return value === undefined || value === null;
 };
 
@@ -21,8 +20,12 @@ export const isStrNullOrWhiteSpace = (
     return isStrNullOrEmpty(value) || value?.trim().length === 0;
 };
 
+/**
+ * Specifies if the whole string represents a finite number.
+ */
 export const isStrNumeric = (value: string | undefined | null) => {
-    return !isStrNullOrWhiteSpace(value) && !isNaN(parseFloat(value!));
+    // Number() converts blank strings to 0, so they must be rejected first.
+    return !isStrNullOrWhiteSpace(value) && Number.isFinite(Number(value));
 };
 
 export const strStartsWithAnyOf = (
@@ -49,7 +52,7 @@ export const strEqualsAnyOf = (input: string, ...params: string[]): boolean => {
 };
 
 /**
- * Upper-cases the first letter of a string.
+ * Upper-cases the first letter of a string and lower-cases the rest.
  */
 export const toTitleCaseWord = (input: string): string => {
     if (isStrNullOrWhiteSpace(input)) {
@@ -60,19 +63,14 @@ export const toTitleCaseWord = (input: string): string => {
 };
 
 /**
- * Upper-cases the first letter of each word of a string.
+ * Converts each whitespace-separated word to title case, keeping the original whitespace.
  */
 export const toTitleCaseSentence = (input: string): string => {
     if (isStrNullOrWhiteSpace(input)) {
         return input;
     }
 
-    return input
-        .split(spaceString)
-        .map((word) =>
-            isStrNullOrWhiteSpace(word) ? word : toTitleCaseWord(word)
-        )
-        .join(spaceString);
+    return input.replace(/\S+/g, (word) => toTitleCaseWord(word));
 };
 
 export const countStrBytes = (value: string): number => {

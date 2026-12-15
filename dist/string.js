@@ -4,9 +4,6 @@ exports.removeBom = exports.countStrBytes = exports.toTitleCaseSentence = export
 exports.emptyString = "";
 exports.spaceString = " ";
 const isStrNullOrUndefined = (value) => {
-    if (typeof value !== "string") {
-        return false;
-    }
     return value === undefined || value === null;
 };
 exports.isStrNullOrUndefined = isStrNullOrUndefined;
@@ -19,7 +16,7 @@ const isStrNullOrWhiteSpace = (value) => {
 };
 exports.isStrNullOrWhiteSpace = isStrNullOrWhiteSpace;
 const isStrNumeric = (value) => {
-    return !(0, exports.isStrNullOrWhiteSpace)(value) && !isNaN(parseFloat(value));
+    return !(0, exports.isStrNullOrWhiteSpace)(value) && Number.isFinite(Number(value));
 };
 exports.isStrNumeric = isStrNumeric;
 const strStartsWithAnyOf = (input, ...params) => {
@@ -51,10 +48,7 @@ const toTitleCaseSentence = (input) => {
     if ((0, exports.isStrNullOrWhiteSpace)(input)) {
         return input;
     }
-    return input
-        .split(exports.spaceString)
-        .map((word) => (0, exports.isStrNullOrWhiteSpace)(word) ? word : (0, exports.toTitleCaseWord)(word))
-        .join(exports.spaceString);
+    return input.replace(/\S+/g, (word) => (0, exports.toTitleCaseWord)(word));
 };
 exports.toTitleCaseSentence = toTitleCaseSentence;
 const countStrBytes = (value) => {
