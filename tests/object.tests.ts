@@ -1,5 +1,5 @@
 import { TestDataFrame } from "./types";
-import { should } from "chai";
+import { expect, should } from "chai";
 import { getObjValueByKey, isEmptyObj, isObj } from "../src/object";
 
 describe("objects", function () {
@@ -14,6 +14,8 @@ describe("objects", function () {
                 { input: { this: { is: "an object" } }, expected: true },
                 { input: {}, expected: true },
                 { input: null, expected: false },
+                { input: undefined, expected: false },
+                { input: [], expected: false },
                 { input: "this is a str", expected: false },
                 { input: true, expected: false },
                 {
@@ -34,6 +36,12 @@ describe("objects", function () {
                 // Tuple: input, expected
                 { input: { this: { is: "an object" } }, expected: false },
                 { input: {}, expected: true },
+                { input: null, expected: false },
+                { input: [], expected: false },
+                {
+                    input: new Date("2022-10-17T14:20:09.428Z"),
+                    expected: false,
+                },
             ];
 
             data.forEach((dataItem) => {
@@ -60,6 +68,12 @@ describe("objects", function () {
                     dataItem.expected
                 );
             });
+        });
+
+        it("should return undefined when the key is missing", function () {
+            expect(getObjValueByKey({ some_key: "value" }, "missing")).to.equal(
+                undefined
+            );
         });
     });
 });
