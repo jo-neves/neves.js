@@ -6,6 +6,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+### Added
+
+- `isWindows`, `isLinux` and `isMacOS`, in the new `os` module.
+- `isLinkedTo` and `createLink`, in the `fileSystem` module.
+
 ## [0.0.2] - 2026-12-15
 
 ### Changed
