@@ -1,9 +1,20 @@
 {
-    "name": "neves.js",
+    "name": "@jo-neves/neves.js",
     "version": "0.0.2",
     "description": "My personal collection of JavaScript/TypeScript wrapper/adapter classes and functions.",
     "main": "dist/index.js",
     "types": "dist/index.d.ts",
+    "files": [
+        "dist",
+        "src"
+    ],
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/jo-neves/neves.js.git"
+    },
+    "publishConfig": {
+        "registry": "https://npm.pkg.github.com"
+    },
     "scripts": {
         "test": "ts-mocha",
         "compile": "tsc"
